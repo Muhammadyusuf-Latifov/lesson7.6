@@ -13,7 +13,9 @@ const Card: FC<Props> = ({ data }) => {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
   };
-
+  const handleUpdate = (item: iProduct) => {
+    console.log(item);
+  };
   return (
     <div className="container ">
       <form
@@ -38,7 +40,10 @@ const Card: FC<Props> = ({ data }) => {
             <p>{item.population}</p>
             <p>{item.area}</p>
             <div className="flex items-center justify-center gap-[10px] mt-[20px]">
-              <button className="w-[50%] py-[8px] border bg-[#6e9fd1] text-[#fff]">
+              <button
+                onClick={() => handleUpdate(item)}
+                className="w-[50%] py-[8px] border bg-[#6e9fd1] text-[#fff]"
+              >
                 Update
               </button>
               <button
