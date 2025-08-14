@@ -1,6 +1,6 @@
 import { memo } from "react";
 import { useFetch } from "../../hooks/UseFetch";
-import Card from "../../components/countryCard/card";
+import Card from "../../components/countryCard/Card";
 import Header from "../../components/header/header";
 export interface iProduct {
   id: string;
@@ -16,7 +16,7 @@ const Home = () => {
 
   return (
     <section>
-        <Header />
+      <Header />
       <div className="container">
         {loading && <p>loading...</p>}
         <Card data={data} />

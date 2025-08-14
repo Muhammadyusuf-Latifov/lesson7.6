@@ -23,8 +23,8 @@ const Card: FC<Props> = ({ data }) => {
       >
         <input type="text" placeholder="Enter the name" />
         <input type="text" placeholder="Enter the capital" />
-        <input type="text" placeholder="Enter the population" />
-        <input type="text" placeholder="Enter the area" />
+        <input type="number" placeholder="Enter the population" />
+        <input type="number" placeholder="Enter the area" />
         <button className="mt-[20px]  py-[7px] px-[20px] text-[#888787] bg-[#fff]">
           Submit
         </button>
